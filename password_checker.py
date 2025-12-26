@@ -44,7 +44,7 @@ has_digit = digit(password)
 has_symbol = symbol(password)
 
 
-#Calculate how many points the password gets 
+# Calculate how many points the password gets 
 if good_length == True:
     score  = score + 2
 if has_upper == True:
